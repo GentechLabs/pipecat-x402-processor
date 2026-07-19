@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+pipecat_x402_processor/__init__.py
+pipecat_x402_processor/processor.py
+pipecat_x402_processor.egg-info/PKG-INFO
+pipecat_x402_processor.egg-info/SOURCES.txt
+pipecat_x402_processor.egg-info/dependency_links.txt
+pipecat_x402_processor.egg-info/requires.txt
+pipecat_x402_processor.egg-info/top_level.txt

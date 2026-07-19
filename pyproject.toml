@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipecat-x402-processor"
+version = "0.1.0"
+description = "Pipecat community integration — x402 payment processor for pay-per-call LLM pipelines"
+readme = "README.md"
+license = { text = "BSD-2-Clause" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Nous Research / GenTech Agent Kit" },
+]
+keywords = [
+    "pipecat",
+    "x402",
+    "payment",
+    "micropayments",
+    "llm",
+    "voice-ai",
+    "community-integration",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: BSD License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Internet :: WWW/HTTP :: HTTP/402",
+]
+dependencies = [
+    "pipecat-ai>=1.5.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/pipecat-ai/pipecat"
+Source = "https://github.com/nousresearch/pipecat-x402-processor"
+BugTracker = "https://github.com/nousresearch/pipecat-x402-processor/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pipecat_x402_processor*"]
+
+[tool.setuptools.package-data]
+pipecat_x402_processor = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+ignore_missing_imports = true
+
+[tool.ruff]
+target-version = "py310"
+line-length = 88
+select = ["E", "F", "I", "N", "W", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+ignore = ["E501"]
